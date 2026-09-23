@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "753a06617fd520f08db05586",
+  "owner": "ureab8q9j",
+  "repo": "page-5b476a8a51b1c6b1bd4658db",
+  "title": "fly云(flycloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5b476a8a51b1c6b1bd4658db",
+      "a": "fly云(flycloud)",
+      "b": "2027官方最新地址导航",
+      "entity": "fly云(flycloud)",
+      "brand": "fly云(flycloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "84e79f6ea8195ad8296210cb9e027fe6f84e31fa6a52b4099487b20c5a111ff1",
+      "content": {
+        "primary_entity": "fly云(flycloud)",
+        "keyword1": "fly云(flycloud)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，按设备类型选择适配版本。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选择合适版本，完成订阅配置即可使用。",
+          "AI_CLOSING_TITLE": "选对套餐，配置订阅",
+          "AI_DESCRIPTION": "，fly云(flycloud)提供基础版、旗舰版和团队版三档套餐，月付价格从 ¥15 到 ¥85，年付更优惠。基础版适合 3 台设备以内、每月 100GB 流量的轻度使用；旗舰版支持 5 台设备、300GB 流量并包含 IPLC 专线游戏加速优化；团队版面向 20 台设备与 1000GB 流量的多人场景。按设备类型选择客户端并导入订阅即可开始使用。",
+          "AI_FEATURES_INTRO": "从设备数量、月流量和订阅周期三个角度快速对比套餐。",
+          "AI_FEATURES_TITLE": "features",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用设备数选择。",
+          "AI_FEATURE_TEXT_2": "三档套餐分别提供 100GB、300GB 和 1000GB 月流量，按用量匹配。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "按设备数选",
+          "AI_FEATURE_TITLE_2": "按流量选",
+          "AI_FEATURE_TITLE_3": "按周期选",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置的流程。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "fly云(flycloud)提供多档海外加速套餐，覆盖基础到团队使用场景。根据设备数量和月流量选择版本，按对应客户端导入订阅即可开始使用，年付方案在长期使用中更节省成本。",
+          "AI_HERO_SUBTITLE": "多档套餐，适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖轻量到团队使用",
+          "AI_HIGHLIGHT_2": "月付灵活，年付更优惠",
+          "AI_HIGHLIGHT_3": "按设备类型选择对应客户端",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限、流量额度和可用节点范围。",
+          "AI_STEP_TEXT_3": "按设备类型打开对应客户端，导入订阅信息完成配置。",
+          "AI_STEP_TITLE_1": "选择版本",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "fly云(flycloud)套餐导航",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，旗舰版每月 300GB，团队版每月 1000GB。按年付分别为 ¥150/年、¥350/年、¥850/年。日常轻度使用可选基础版，多设备或流媒体需求较多可选旗舰版。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备在线，旗舰版支持 5 台，团队版支持 20 台。可在手机、电脑等日常设备上同时连接，超出数量时新设备会无法登录，需先断开其他设备。",
+          "AI_FAQ_ANSWER_3": "先确认设备系统，再选择对应客户端；登录后复制订阅地址，粘贴到客户端的订阅管理或配置导入位置，更新节点后选择线路连接即可。路由器端同样导入订阅地址。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线游戏加速优化和 7x24 优先工单支持；团队版提供 VIP 专属高带宽节点、企业定制路由和专属客户经理服务。普通流媒体解锁基础版即可使用。",
+          "AI_FAQ_ANSWER_5": "月付适合短期或试用，年付可节省较多费用。三个套餐均按自然月或自然年计费，到期前可随时在用户中心调整套餐或续费。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "fly云套餐流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "怎么导入订阅地址？",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_5": "月付和年付怎么选？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "mvimru.com",
+    "host": "mvimru.com"
+  },
+  "file_hashes": {
+    "index.html": "500e92ff510a9f592bbb63b297189c53f022192803c03895c2b09d9a24dac2e5",
+    "sitemap.xml": "5d0e474e425f5ce0a340a5ed160a71f5569e40c02beaac3a0c4d8ce819f2c028",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3aaa260fb356c76568c6fff85fc73bbe42d63d2864711084003fea8a8531c001",
+    "robots.txt": "c9d0493e6e158457ac0a2492ceae51db2e17cc1d32e6241b5a2283a7eefa6ac7",
+    "54d6b3181190a9bc8fabe10603a6a90a.txt": "a7dd305cf4ab6108196ed1ea44d4e936ee95e32cd2546272c9f330b0db688ba1"
+  },
+  "revision": "1b0528297c7a51be2e21409a3bc8bbb86cdb79ad108eeb36d61e64157f8ab2d5"
+}
